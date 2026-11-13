@@ -4,7 +4,7 @@ resolver = "2"
 
 [workspace.package]
 version = "0.2.7"
-authors = ["COOLJAPAN OU (Team Kitasan)"]
+authors = ["COOLJAPAN OU (Team KitaSan)"]
 edition = "2021"
 rust-version = "1.81.0"
 repository = "https://github.com/cool-japan/oxicode"

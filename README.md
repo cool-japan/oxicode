@@ -748,7 +748,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## Sponsorship
 
-OxiCode is developed and maintained by **COOLJAPAN OU (Team Kitasan)**.
+OxiCode is developed and maintained by **COOLJAPAN OU (Team KitaSan)**.
 
 If you find OxiCode useful, please consider sponsoring the project to support continued development of the Pure Rust ecosystem.
 
